@@ -50,6 +50,18 @@ namespace ed2026Stefan
             {
                 btnPrevious.Enabled = false;
             }
+            else
+            {
+                btnPrevious.Enabled = true;
+            }
+            if (br_red == podaci.Rows.Count - 1)
+            {
+                btnNext.Enabled = false;
+            }
+            else
+            {
+                btnNext.Enabled = true;
+            }
         }
 
         private void btnNext_Click(object sender, EventArgs e)
